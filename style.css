@@ -1,0 +1,153 @@
+/* Mein Bialetti --> Design */
+:root {
+    /* Farben lightmode*/
+    --background-1: #fff9f0;
+    --background-2: #f4dcc0;
+    --text: #25160e;
+    --muted: #6a4733;
+    --linie: #5a3a28;
+    --button: #c8400f;
+    --button-hover: #9c2e08;
+    --button-click: #e8743b;
+
+    --font-family: racing-sans-one, Inter, Roboto;
+}
+
+:root[data-theme="dark"] {
+    /* Farben darkmode*/
+    --background-1: #130e0b;
+    --background-2: #2b1d16;
+    --text: #f6eadf;
+    --muted: #c9ad98;
+    --button-hover: #ffa56e;
+    --button-click: #ffc29a;
+}
+
+/*Grundlagen*/
+{
+    margin: 0
+;
+    padding: 0
+;
+    box-sizing: border-box
+;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-1);
+    color: var(--text);
+    line-height: 2px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.75rem
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+p {
+    margin-bottom: 1rem
+}
+
+main {
+    max-width: 60rem;
+    margin: 0;
+    padding: 3rem 1.5rem;
+}
+
+/* header */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    padding-top: 1.5rem;
+    background-color: var(--background-2);
+    border-bottom: 2px solid var(--linie);
+}
+
+.logo {
+    font-size: 1.5rem;
+    color: var(--text);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--button);
+}
+
+nav a.active {
+    color: var(--button);
+    font-weight: bold;
+}
+
+.theme-toggle {
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 2px solid var(--linie);
+    background: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+/* footer */
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem;
+    background-color: var(--background-2);
+    color: var(--muted);
+    border-top: 2px solid var(--linie);
+}
+
+.site-footer p {
+    margin-bottom: 0;
+}
+
+/*Knopf*/
+.button {
+    display: inline-block;
+    padding-top: 0.75rem;
+    padding-right: 1.5rem;
+    background-color: var(--button);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--button-hover)
+}
+
+.button:active {
+    background-color: var(--button-click);
+}
+
+
