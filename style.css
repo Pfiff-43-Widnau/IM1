@@ -150,4 +150,20 @@ nav a.active {
     background-color: var(--button-click);
 }
 
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.hero-text,
+.hero img {
+    flex: 1;
+}
+
+hero img {
+    border-radius: 12px;
+}
+
 
