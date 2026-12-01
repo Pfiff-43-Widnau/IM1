@@ -13,7 +13,7 @@
     --button-klick: #e8743b;
     --shadow: 0 6px 20px -2px rgba(20, 10, 5, 0.18);
 
-    --font-display: "Racing Sans One", "Impact", sans-serif;
+    --font-display: "Racing Sans One", "sans-serif";
     --font-text: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
     --page-width: 1512px;
@@ -39,3 +39,105 @@
     font-weight: 400;
     font-style: normal;
 }
+
+/*Grundstil*/
+
+* {
+    box-sizing: border-box; /* Breite inkl. Innenabstand und Rahmen */
+    margin: 0; /* Browser-Abstände entfernen */
+    padding: 0;
+}
+
+body {
+    background: var(--background-1);
+    color: var(--text);
+    font-family: var(--font-text), serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-display), Serif;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+p + p {
+    margin-top: 12px;
+}
+
+/* Abstand zwischen zwei Absätzen */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Inhaltsbereich jeder Seite */
+.inhalt {
+    max-width: 1368px;
+    margin: 0 auto;
+    padding: 36px 24px;
+}
+
+/* Der Inhaltsbereich jeder Seite */
+.inhalt {
+    max-width: 1368px; /* nicht endlos breit */
+    margin: 0 auto; /* zentriert */
+    padding: 36px 24px; /* oben/unten 36, links/rechts 24 */
+}
+
+@media (min-width: 900px) {
+    body {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .inhalt {
+        padding: 120px 72px;
+    }
+}
+
+/* =========================================
+3. KOPFBEREICH
+========================================= */
+.kopf {
+    background: var(--background-2);
+    border-bottom: 6px solid var(--button); /*Rote Linie*/
+    padding: 20px 24px 24px;
+    display: grid;
+    grid-template-columns: 1fr auto; /* Logo | Dark-Knopf */
+    align-items: center;
+    gap: 16px
+}
+
+.logo {
+    font-family: var(--font-text);
+    font-size: 32px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav {
+    grid-column: 1/-1; /* über die ganze Breite */
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 x 2 Buttons */
+    gap: 8px 38px; /* Zeilen | Spalten */
+}
+
+.darkmode {
+    width: 72px;
+    height: 62px;
+    border: 0;
+    border-radius: 50%; /*Rund*/
+    background: var(--text);
+    color: var(--background-1);
+    font: 600 12px var(--font-text);
+    display: flex;
+    flex-direction: column; /* Icon über Text */
+    align-items: center;
+    justify-content: center;
+    cursor: pointer; /*Hand-Cursor*/
+}
+
+
