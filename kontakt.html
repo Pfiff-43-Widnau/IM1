@@ -23,7 +23,37 @@
 </header>
 
 <main class="inhalt text-seite">
-    <!--HIer kommt der Inhalt der jeweiligen Seite hin -->
+    <h1>Kontakt</h1>
+    <p>Ob Bialett, Wandern oder einfach ein Hallo - Ich freue mich auf deine Nachricht</p>
+
+    <form class="formular" action="#" method="POST">
+        <div class="formular-knopf">
+            <span>Pflichtfelder</span>
+        </div>
+        <div class="zwei-spalten">
+                <input type="text" name="name" placeholder="Dein Vor- und Nachname" required>
+            </label>
+            <label>E-Mail *
+                <input type="email" name="email" placeholder="dein.name@beispiel.ch" required>
+            </label>
+        </div>
+        <label>Betreff (optional)
+            <input type="text" name="betreff" placeholder="Worum geht es?">
+        </label>
+        <label>Nachricht *
+            <textarea name="nachricht" rows="6" placeholder="Was möchtest du mir mitteilen?" required>
+</textarea>
+        </label>
+        <label class="checkbox">
+            <input type="checkbox" name="einwilligung" required>
+            Ich stimme der Verwendung meiner Angaben zur Bearbeitung meiner Anfrage zu.
+            *
+        </label>
+        <div class="formular-ende">
+            <span>Deine Angaben bleiben vertraulich.</span>
+            <button class="knopf" type="submit">Senden</button>
+        </div>
+    </form>
 </main>
 
 </main>
