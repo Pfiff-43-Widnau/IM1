@@ -8,30 +8,28 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-    <a href="index.html" class="logo">Mein Bialetti</a>
-    <nav>
-        <a href="index.html" class="active">Start</a>
-        <a href="kaffee_kochen.html">Kaffee kochen</a>
+<header class="kopf">
+    <a class="logo" href="index.html">Mein Bialetti</a>
+    <button class="darkmode" type="button" aria-label="Dark Mode ein/aus">
+        <span class="darkmode-icon">🌙</span>
+        <span class="darkmode-text">Dark</span>
+    </button>
+    <nav class="nav">
+        <a href="index.html" class="aktiv" aria-current="=page">Start</a>
         <a href="kontakt.html">Kontakt</a>
+        <a href="kaffee_kochen.html">Kaffee kochen</a>
         <a href="me.html">Über mich</a>
     </nav>
-    <button id="theme-toggle" class="theme-toggle">🌙</button>
 </header>
 
-<main>
-    <section class="hero">
-        <div class="hero-text">
-            <h1>Mein Bialetti</h1>
-            <p> auf dieser Seite geht es um mein Bialetti</p>
-            <a href="kaffee_kochen.html" class="button">so kochst du Kaffee</a>
-        </div>
-        <img src="img/Bialetti_ganz.jpeg" alt="">
-    </section>
+<main class="inhalt">
+      <!--HIer kommt der Inhalt der jeweiligen Seite hin -->
 </main>
-<footer class="site-footer">
-    <p>© 2026 Mein Bialetti</p>
-    <a href="impressum.html">Impressum</a>
+
+</main>
+<footer class="fuss">
+    <a class="knopf" href="https://www.fhgr.ch" target="_blank" rel="noopener">FHGR</a>
+    <a class="knopf" href="impressum.html">Impressum</a>
 </footer>
 <script src="script.js"></script>
 </body>
