@@ -166,4 +166,22 @@ hero img {
     border-radius: 12px;
 }
 
+/*Startseite*/
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.hero-text
+.hero img {
+    flex: 1;
+}
+
+.hero img {
+    border-radius: 12px
+}
+
+
 
