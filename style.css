@@ -18,3 +18,17 @@
     --radius-card: 24px;
     --radius-field: 12px;
 }
+
+/*Variabeln Darkmode*/
+:root[data-theme="dark"] {
+    --background-1: #130e0b;
+    --background-2: #2b1d16;
+    --text: #f6eadf;
+    --muted: #c9ad98;
+    --linie: #7d5c48;
+    --button: #ff8f4f;
+    --button-hover: #ffa56e;
+    --button-klick: #ffc29a;
+    --shadow: 0 6px 20px -2px rgba(0, 0, 0, 0.55);
+}
+
