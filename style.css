@@ -140,4 +140,270 @@ img {
     cursor: pointer; /*Hand-Cursor*/
 }
 
+.darkmode-icon {
+    font-size: 20px;
+    linie-hight: 1;
+}
 
+/*Buttons*/
+
+.nav a,
+.knopf {
+    display: flex;
+    align-items: center; /*Text vertikal mittig */
+    justify-content: center; /*Text horizontal mittig*/
+    height: 80px;
+    border: 0;
+    border-radius: 999px; /*Pillenform*/
+    background: var(--button);
+    color: var(--text);
+    font-family: var(--font-text);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform .15s, filter .15s; /* sanfter Übergang */
+}
+
+.nav a:hover,
+.knopf:hover {
+    filter: brightness(1.1); /*etwas heller*/
+    transform: translateY(-2px); /*leicht anheben*/
+}
+
+.nav a.aktiv {
+    box-shadow: inset 0 0 0 3px var(--text); /*Rahmen innen*/
+}
+
+/* =========================================
+5. FUSSBEREICH
+========================================= */
+
+.fuss {
+    background: var(--background-2);
+    border-top: solid var(--linie);
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 28px 24px;
+}
+
+.fuss .kopf {
+    width: 157px;
+    height: 52px
+}
+
+@media (min-width: 900px) {
+    .kopf {
+        grid-teplate-colums: auto auto 1fr; /* Logo | Dark | Menü */
+        padding: 34px 72px;
+        gap: 45px;
+    }
+
+    .logo {
+        font-size: 64px;
+        letter-spacing: -1.28px
+    }
+
+    .nav {
+        grid-column: auto; /*nicht mehr ganze Breite*/
+        display: flex; /* Buttons in einer Reihe*/
+        justify-content: flex-end; /*nach rechts*/
+        gap: 45px;
+    }
+
+    .nav a {
+        width: 166px;
+        height: 84px
+    }
+
+    .darkmode {
+        width: 101px;
+        height: 88px
+    }
+
+    .fuss {
+        padding: 70px;
+        gap: 72px
+    }
+
+    .fuss .kopf {
+        width: 183px;
+        height: 61px;
+    }
+}
+
+/* =========================================
+6. STARTSEITE
+========================================= */
+.start {
+    display: grid;
+    gap: 28px;
+
+    grid-teplate.areas
+; /* Mobile: Reihenfolge wie in Figma */
+"t2" "held" "t1" "t3" "t4" "t5" "t6";
+}
+
+.t1 {
+    grid-area: t1;
+}
+
+.t2 {
+    grid-area: t2;
+    text-align: center;
+}
+
+.t3 {
+    grid-area: t3;
+}
+
+.t4 {
+    grid-area: t4;
+}
+
+.t5 {
+    grid-area: t5;
+}
+
+.t6 {
+    grid-area: t6;
+}
+
+.start h2 {
+    font-size: 24px;
+    margin-bottom: 8px
+}
+
+/* Trennlinien zwischen den Texten (nur Mobile) */
+.t1, .t3, .t4, .t5 {
+    border-bottom: 1px solid var(--linie);
+    padding-bottom: 28px;
+}
+
+/* Das Bialetti auf den Kreisen */
+.held {
+    grid-area: held;
+    position: relative; /* Bezugspunkt für die Kreise */
+    width: 300px;
+    aspect-ratio: 1; /* quadratisch */
+    margin: 0 auto;
+    display: grid;
+    place-items: center; /* Bild in die Mitte */
+}
+
+.held::before,
+.held::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+}
+
+.held::before {
+    background: var(--background-2); /* Name wie in deinem :root */
+}
+
+.held::after {
+    border: 3px dotted var(--button); /* Name wie in deinem :root */
+    translate: -14px -14px;
+}
+
+.held img {
+    position: relative;
+    z-index: 1; /* vor die Kreise */
+    width: 75%;
+}
+
+@media (min-width: 900px) {
+    .start {
+        grid-template-columns: repeat(3, 1fr); /* 3 Spalten */
+        column-gap: 120px;
+        row-gap: 60px;
+        grid-template-areas:
+            "t1   t2   t3"
+            "held held held"
+            "t4   t5   t6";
+    }
+
+    .t2 {
+        text-align: left;
+    }
+
+    .t1, .t3, .t4, .t5 {
+        border-bottom: 0;
+        padding-bottom: 0;
+    }
+
+    .held {
+        width: 600px;
+    }
+
+    .held::after {
+        translate: -24px -24px;
+    }
+}
+
+/* =========================================
+7. KAFFEE KOCHEN
+========================================= */
+
+.schritte {
+    display: grid;
+    gap: 28px;
+}
+
+.schritt h2 {
+    font-size: 32px;
+}
+
+.schritt img {
+    width: 100%;
+    aspect-ratio: 3/4; /*Hochformat*/
+    obejct-fit: cover; /*Bild füllt aus, ohne Verzerrung*/
+    border-radius: 16px;
+    margin: 16px;
+}
+
+@media (min-width: 900px) {
+    .schritte {
+        gap: 120px;
+    }
+
+    schritt {
+        display: grid;
+        grid-template-columns: 500px 1fr; /* Foto | Text */
+        column-gap: 96px;
+        align-content: start;
+    }
+
+    .schritt img {
+        grid-column: 1;
+        grid-row: 1 / span 2; /*Fotos über 2 Zeilen hoch*/
+        margin: 0;
+    }
+}
+
+/* =========================================
+8. ÜBER MICH
+========================================= */
+
+.intro {
+    margin-bottom: 8px
+}
+
+.klapp {
+    background: var(--background-2);
+    border-radius: 24px;
+    padding: 24px;
+    margin-top: 24px;
+}
+
+.klapp summary {
+    list-style: none; /*Standart Dreieck weg*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+}
